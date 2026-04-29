@@ -1,0 +1,17 @@
+{
+  "name": "gemini-image-gen",
+  "version": "1.0.0",
+  "description": "Gemini image generation MCP server (Imagen 4.0 + Gemini 2.5 Flash Image fallback)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^1.50.1",
+    "@modelcontextprotocol/sdk": "^1.29.0"
+  }
+}
