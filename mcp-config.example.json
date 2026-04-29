@@ -2,10 +2,7 @@
   "mcpServers": {
     "gemini-image": {
       "command": "node",
-      "args": ["<path-to-repo>/gemini-image-gen/index.js"],
-      "env": {
-        "GEMINI_API_KEY": "<your-gemini-api-key>"
-      }
+      "args": ["<클론한 경로>/gemini-image-gen/index.js"]
     }
   }
 }
